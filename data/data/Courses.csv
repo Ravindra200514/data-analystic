@@ -1,0 +1,51 @@
+CourseID,CourseName,CourseCategory,CourseType,CourseLevel
+C001,Course on UX UI 0,Design,Interactive Text,Beginner
+C002,Course on UX UI 1,Business,Video Course,Beginner
+C003,Course on SEO 2,Marketing,Video Course,Beginner
+C004,Course on UX UI 3,Data Science,Interactive Text,Intermediate
+C005,Course on Python 4,Marketing,Video Course,Beginner
+C006,Course on UX UI 5,Data Science,Interactive Text,Beginner
+C007,Course on UX UI 6,Web Development,Video Course,Advanced
+C008,Course on Leadership 7,Data Science,Live Cohort,Advanced
+C009,Course on Python 8,Design,Interactive Text,Advanced
+C010,Course on UX UI 9,Business,Live Cohort,Advanced
+C011,Course on Machine Learning 10,Web Development,Video Course,Beginner
+C012,Course on Machine Learning 11,Data Science,Interactive Text,Beginner
+C013,Course on Python 12,Marketing,Video Course,Intermediate
+C014,Course on Python 13,Web Development,Video Course,Intermediate
+C015,Course on UX UI 14,Web Development,Interactive Text,Beginner
+C016,Course on UX UI 15,Data Science,Interactive Text,Advanced
+C017,Course on Python 16,Web Development,Live Cohort,Beginner
+C018,Course on SEO 17,Marketing,Interactive Text,Beginner
+C019,Course on SEO 18,Web Development,Video Course,Intermediate
+C020,Course on Python 19,Marketing,Video Course,Intermediate
+C021,Course on Python 20,Data Science,Interactive Text,Intermediate
+C022,Course on SEO 21,Business,Video Course,Beginner
+C023,Course on SEO 22,Web Development,Video Course,Advanced
+C024,Course on Machine Learning 23,Business,Video Course,Beginner
+C025,Course on Leadership 24,Marketing,Video Course,Beginner
+C026,Course on SEO 25,Web Development,Video Course,Advanced
+C027,Course on SEO 26,Design,Video Course,Advanced
+C028,Course on JavaScript 27,Business,Video Course,Advanced
+C029,Course on Machine Learning 28,Web Development,Video Course,Advanced
+C030,Course on Machine Learning 29,Business,Live Cohort,Intermediate
+C031,Course on UX UI 30,Web Development,Video Course,Intermediate
+C032,Course on Leadership 31,Data Science,Video Course,Beginner
+C033,Course on Leadership 32,Business,Interactive Text,Beginner
+C034,Course on Python 33,Design,Video Course,Beginner
+C035,Course on JavaScript 34,Design,Live Cohort,Beginner
+C036,Course on UX UI 35,Marketing,Interactive Text,Intermediate
+C037,Course on Leadership 36,Web Development,Video Course,Beginner
+C038,Course on SEO 37,Business,Video Course,Beginner
+C039,Course on SEO 38,Marketing,Interactive Text,Beginner
+C040,Course on SEO 39,Business,Live Cohort,Intermediate
+C041,Course on UX UI 40,Web Development,Video Course,Beginner
+C042,Course on Machine Learning 41,Design,Interactive Text,Advanced
+C043,Course on Machine Learning 42,Data Science,Video Course,Beginner
+C044,Course on Leadership 43,Design,Live Cohort,Beginner
+C045,Course on Machine Learning 44,Marketing,Video Course,Intermediate
+C046,Course on UX UI 45,Data Science,Live Cohort,Advanced
+C047,Course on Python 46,Marketing,Interactive Text,Beginner
+C048,Course on Python 47,Web Development,Interactive Text,Intermediate
+C049,Course on Machine Learning 48,Data Science,Video Course,Intermediate
+C050,Course on JavaScript 49,Marketing,Video Course,Beginner
